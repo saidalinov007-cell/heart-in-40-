@@ -1,0 +1,27 @@
+* { box-sizing: border-box }
+body {
+  margin: 0; overflow: hidden; color: #fff3ed;
+  background: radial-gradient(ellipse at 50% 46%, #9b103e 0%, #54051f 33%, #210310 66%, #0d0108 100%);
+  font: 14px "Segoe UI", sans-serif;
+}
+canvas { display:block; width:100vw; height:100vh; height:100dvh; touch-action:none; cursor:grab }
+canvas:active { cursor:grabbing }
+canvas:focus-visible { outline: 1px solid pink; outline-offset:-3px }
+header, aside, footer { position:fixed; width:100%; text-align:center; pointer-events:none }
+header, #language { text-transform:uppercase; font-size:10px; letter-spacing:.24em; color:#ffbecb }
+header { top:5%; display:flex; align-items:center; justify-content:center; gap:14px }
+i { background:#ff859f; width:5px; height:5px; transform:rotate(45deg); box-shadow:0 0 10px #ff4071 }
+footer { top:80%; transition:opacity .32s }
+#phrase { font:italic clamp(26px,min(8vw,5vh),58px) Georgia,serif; text-shadow:0 0 18px #ff698c }
+#language { margin-top:1vh }
+aside { bottom:3%; font-size:clamp(10px,2.8vw,13px); color:#e3aab8 }
+button {
+  position:fixed; top:calc(5% - 13px); right:3%; border:1px solid #ffc2d144;
+  border-radius:50%; width:40px; height:40px; color:#ffcbd6; background:transparent;
+  cursor:pointer; display:grid; place-items:center
+}
+button:hover { background:#ffffff12 }
+button::before { content:""; width:4px; height:12px; border-inline:2px solid }
+button.stopped::before { width:0; height:0; border:7px solid transparent; border-left:10px solid; margin-left:10px }
+@media(max-width:480px) { header { font-size:9px; gap:8px; letter-spacing:.15em } }
+@media(max-height:500px) { aside { display:none } footer { top:78% } }
